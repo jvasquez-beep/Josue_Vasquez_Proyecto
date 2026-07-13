@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido - APELLIDO1 APELLIDO2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-box">
+      <img src="logo-unein.png" alt="Logo de la institución">
+      <h1>Contenido del tema</h1>
+    </div>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#investigacion">Investigación</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#fuentes-contenido">Fuentes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Análisis de la eficiencia térmica del agua y el hielo en la
+disipación de calor generado por Efecto Joule.</h2>
+      <p>
+        
+      </p>
+      <button onclick="volverInicio()">Volver a la página principal</button>
+    </section>
+
+    <section id="investigacion">
+      <h2>Investigación del tema</h2>
+      <p>
+        Cuando un componente se calienta por el paso de la corriente eléctrica, el agua y el hielo funcionan como un gran equipo de rescate térmico, pero cada uno con su propia estrategia. El agua líquida es la aliada perfecta para el trabajo diario y constante; tiene una capacidad asombrosa para absorber calor sin calentarse de inmediato y, si la pones a circular, se lleva esa energía térmica lejos del sistema de forma continua. Por su parte, el hielo es el héroe de las emergencias: cuando ocurre un chispazo o un pico de energía repentino, se sacrifica derritiéndose y absorbe un impacto de calor enorme de golpe, manteniendo la temperatura congelada y estable mientras cambia de estado. En conclusión, para un enfriamiento constante y duradero lo ideal es el agua en movimiento, pero para proteger el sistema de golpes de calor imprevistos, el hielo es el escudo definitivo.
+      </p>
+
+      <div class="science-image">
+        <h3>Imagen del tema</h3>
+        <img src="Proceso.png" class="image-20" alt="Imagen relacionada con el tema seleccionado">
+        <p><strong></p>
+      </div>
+    </section>
+
+    <section id="preguntas">
+      <h2>Preguntas generales del contenido</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Pregunta 1</h3>
+          <p><strong>¿Qué es el tema seleccionado y cuáles son sus características principales?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta1')">Mostrar respuesta</button>
+          <div id="respuesta1" class="answer">
+            Este tema analiza cómo el agua líquida y el hielo enfrían los componentes eléctricos que se calientan por el paso de la corriente. Sus características principales son el agua en circulación como enfriador constante para el día a día, y el hielo como escudo de emergencia que absorbe calor masivo al derretirse.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 2</h3>
+          <p><strong>¿Por qué es importante y en qué situaciones se aplica?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta2')">Mostrar respuesta</button>
+          <div id="respuesta2" class="answer">
+            Este tema es vital para evitar que la tecnología moderna y las baterías de autos eléctricos se destruyan por sobrecalentamiento. En la vida real, se aplica en circuitos de agua que enfrían computadoras de alto rendimiento y en sistemas de acumulación de hielo para refrigerar centros de datos masivos.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 3</h3>
+          <p><strong>¿Cómo se relaciona este tema con la Física y la Química?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta3')">Mostrar respuesta</button>
+          <div id="respuesta3" class="answer">
+            Este tema se une a la Física mediante la termodinámica que explica cómo se genera y transfiere el calor por el paso de corriente, y a la Química a través de los puentes de hidrógeno del agua que le permiten absorber tanta energía al derretirse o calentarse.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fuentes-contenido">
+      <h2>Fuentes consultadas para contenido.html</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tema consultado</th>
+            <th>Autor o institución</th>
+            <th>Fecha</th>
+            <th>Enlace</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Efecto Joule y su impacto en la generación de energía térmica en conductores eléctricos.</td>
+            <td>SimScale</td>
+            <td>2023</td>
+            <td><a href="https://www.simscale.com/docs/simwiki/heat-transfer-thermal-analysis/what-is-joule-heating/" target="_blank">Ver fuente</a></td>
+          </tr>
+          <tr>
+            <td>DETERMINACIÓN EXPERIMENTAL DE LA CANTIDAD DE CALOR EMITIDA POR UN CIRCUITO ELECTRÓNICO:</td>
+            <td>Jeison Marin, Rodrigo Correa, Diego Tibaduiza.</td>
+            <td>(2012)</td>
+            <td><a href="http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S1692-33242012000100016" target="_blank">Ver fuente</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto Interdisciplinario de Programación, Física y Química | Página de contenido</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
